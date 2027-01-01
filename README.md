@@ -71,6 +71,8 @@ Tried on an RTX 4090, an RTX 4090 laptop, an RTX 5080 and an RX 7900 XTX.
 
 If a reading is wrong or missing, choose **Help > Save sensor report** and attach the file to an issue.
 
+How the undocumented readings work, and what was checked on real cards, is in [SENSORS.md](SENSORS.md).
+
 ## Build from source
 
 The program is C++17 and is built on Linux with mingw-w64. On Debian or Ubuntu:
