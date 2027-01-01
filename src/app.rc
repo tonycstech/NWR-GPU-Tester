@@ -1,0 +1,44 @@
+#include <windows.h>
+#include "resource.h"
+IDI_APP ICON "app.ico"
+1 RT_MANIFEST "app.manifest"
+IDR_KERNELS RCDATA "../src/kernels.cl"
+110 RCDATA "barlow400.ttf"
+111 RCDATA "barlow500.ttf"
+112 RCDATA "barlow600.ttf"
+113 RCDATA "barlowc600.ttf"
+120 RCDATA "vsMesh.dxbc"
+121 RCDATA "vsShadow.dxbc"
+122 RCDATA "vsFull.dxbc"
+123 RCDATA "psMesh.dxbc"
+124 RCDATA "psFloor.dxbc"
+125 RCDATA "psSky.dxbc"
+126 RCDATA "psBright.dxbc"
+127 RCDATA "psBlur.dxbc"
+128 RCDATA "psTone.dxbc"
+129 RCDATA "psShow.dxbc"
+130 RCDATA "csCompare.dxbc"
+131 RCDATA "vsFur.dxbc"
+132 RCDATA "psFur.dxbc"
+133 RCDATA "vsFlag.dxbc"
+134 RCDATA "psFlag.dxbc"
+135 RCDATA "psFire.dxbc"
+136 RCDATA "psLabel.dxbc"
+137 RCDATA "vsGrass.dxbc"
+138 RCDATA "psGrass.dxbc"
+139 RCDATA "psFace.dxbc"
+IDR_LOGO_MASK RCDATA "logo.rgba"
+IDR_LOGO RCDATA "logo.png"
+1 VERSIONINFO
+FILEVERSION 2,9,0,0
+PRODUCTVERSION 2,9,0,0
+BEGIN
+  BLOCK "StringFileInfo" BEGIN BLOCK "040904b0" BEGIN
+    VALUE "FileDescription", "NWR GPU Tester"
+    VALUE "ProductName", "NWR GPU Tester"
+    VALUE "FileVersion", "2.9"
+    VALUE "ProductVersion", "2.9"
+    VALUE "OriginalFilename", "NWR-GPU-Tester.exe"
+  END END
+  BLOCK "VarFileInfo" BEGIN VALUE "Translation", 0x409, 1200 END
+END
